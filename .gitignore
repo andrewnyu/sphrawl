@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.gpkg
+*.geojson
+*.shp
+*.dbf
+*.shx
+*.cpg
+*.zip
+.ipynb_checkpoints/
+.env
+data/
+
+*.csv
+cache/

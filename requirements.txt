@@ -1,0 +1,5 @@
+osmnx==1.9.3
+geopandas>=0.14
+shapely>=2.0
+pandas>=2.2
+pyproj>=3.6
